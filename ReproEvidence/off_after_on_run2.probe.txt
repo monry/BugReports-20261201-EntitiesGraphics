@@ -1,0 +1,1 @@
+"world=Default World play=True frame=4424 entitiesWithMMI=1 entitiesWithRMA=1\n[0] default(None)\n[1] hostEntityId=34798:256 hostValueNull=True objFromIdNull=True MaterialObjectsNull=True MeshObjectsNull=True\nuniqueRMA(non-default)=1\nliveHost id=34794:768 name='' RefCount=1 CreatedInMemory=False\npendingQueueCount=0"
