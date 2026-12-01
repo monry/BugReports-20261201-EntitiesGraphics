@@ -11,6 +11,10 @@ Unity 7000.0.0a22 (dbac4d68c4de) / com.unity.entities 7.0.0 / com.unity.entities
 - Actual: nothing renders, no errors. Happens on every play, including the first after Editor launch.
 - Enabling Domain Reload makes the cube render every time.
 
+## Workaround
+
+While in Play Mode, clicking **Reimport** on the SubScene component's Inspector (under "Closed SubScenes") makes the cube render correctly.
+
 ## Evidence (`ReproEvidence/`)
 
 - `fresh_launch_off_*`, `off_after_on_*`: Domain Reload disabled → empty frame.
